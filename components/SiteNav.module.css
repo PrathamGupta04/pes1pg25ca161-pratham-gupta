@@ -1,0 +1,28 @@
+.header {
+  border-bottom: 1px solid #ddd;
+  background: #fff;
+}
+
+.nav {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #222;
+}
+
+.links a {
+  margin-left: 20px;
+  color: #333;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}
